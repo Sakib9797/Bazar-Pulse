@@ -1,5 +1,50 @@
 {
   "champion": {
+    "version": 9,
+    "config": {
+      "name": "qlgbm_smooth",
+      "learning_rate": 0.05,
+      "num_leaves": 15,
+      "min_data_in_leaf": 500,
+      "feature_fraction": 0.8,
+      "bagging_fraction": 0.8,
+      "bagging_freq": 1,
+      "num_boost_round": 300,
+      "seed": 7
+    },
+    "file": "models/model_v0009.json.gz",
+    "trained_until": "2026-12-06",
+    "trained_at": "2026-12-06T21:03:37+00:00",
+    "backtest": {
+      "pinball_model": 2.2543290748483327,
+      "pinball_climatology": 2.342461124235711,
+      "coverage_model": 0.8848446417247939,
+      "coverage_climatology": 0.8961318960050729,
+      "width_model": 8.45496766510767,
+      "width_climatology": 9.646606316444656,
+      "mape_mid": 1.9807511756771985,
+      "mape_naive": 1.9593870976867562,
+      "rows": 7885,
+      "skill": 0.03762369777476404,
+      "products": 59,
+      "products_beating_climatology": 29,
+      "skill_h7": -0.05848508772344729,
+      "coverage_h7": 0.8832933653077538,
+      "skill_h14": 0.043965126386939724,
+      "coverage_h14": 0.8710450623202302,
+      "skill_h21": 0.05473176969270144,
+      "coverage_h21": 0.8881081081081081,
+      "skill_h28": 0.07694039593214241,
+      "coverage_h28": 0.9032480995162405
+    },
+    "conformal": {
+      "7": 0.00010773227233518644,
+      "14": 1.2864473545876476e-05,
+      "21": -0.00021631570197170927,
+      "28": -0.0004529794169746817
+    }
+  },
+  "previous": {
     "version": 8,
     "config": {
       "name": "qlgbm_smooth",
@@ -42,51 +87,6 @@
       "14": -8.947199906283173e-05,
       "21": -0.00037728821573539183,
       "28": -0.0008539559266864735
-    }
-  },
-  "previous": {
-    "version": 7,
-    "config": {
-      "name": "qlgbm_smooth",
-      "learning_rate": 0.05,
-      "num_leaves": 15,
-      "min_data_in_leaf": 500,
-      "feature_fraction": 0.8,
-      "bagging_fraction": 0.8,
-      "bagging_freq": 1,
-      "num_boost_round": 300,
-      "seed": 7
-    },
-    "file": "models/model_v0007.json.gz",
-    "trained_until": "2026-11-22",
-    "trained_at": "2026-11-22T20:06:37+00:00",
-    "backtest": {
-      "pinball_model": 2.116245055336847,
-      "pinball_climatology": 2.1905349631737216,
-      "coverage_model": 0.9075706214689265,
-      "coverage_climatology": 0.9023728813559322,
-      "width_model": 8.828292163001858,
-      "width_climatology": 9.70549239052335,
-      "mape_mid": 1.7979992196434296,
-      "mape_naive": 1.784935947008872,
-      "rows": 8850,
-      "skill": 0.03391404797723063,
-      "products": 59,
-      "products_beating_climatology": 22,
-      "skill_h7": -0.033373431011489485,
-      "coverage_h7": 0.8901960784313725,
-      "skill_h14": 0.06446939356997239,
-      "coverage_h14": 0.8936348408710217,
-      "skill_h21": 0.04260905158830108,
-      "coverage_h21": 0.9227742252828333,
-      "skill_h28": 0.040703052676148155,
-      "coverage_h28": 0.9390394088669951
-    },
-    "conformal": {
-      "7": -8.12365478377378e-05,
-      "14": -0.00019088273992903405,
-      "21": -0.0013743329103152718,
-      "28": -0.0015148570855760648
     }
   },
   "decisions": [
@@ -194,6 +194,19 @@
       "reason": "kept qlgbm_smooth (2.2083); best challenger qlgbm_smooth at 2.2083 (needs >= 2% improvement)",
       "version": 8,
       "at": "2026-11-29T21:05:31+00:00"
+    },
+    {
+      "kind": "weekly",
+      "promoted": false,
+      "scores": {
+        "qlgbm": 2.2874,
+        "qlgbm_deep": 2.382,
+        "qlgbm_smooth": 2.2543
+      },
+      "climatology": 2.3425,
+      "reason": "kept qlgbm_smooth (2.2543); best challenger qlgbm_smooth at 2.2543 (needs >= 2% improvement)",
+      "version": 9,
+      "at": "2026-12-06T21:03:37+00:00"
     }
   ]
 }
