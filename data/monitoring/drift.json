@@ -1,31 +1,29 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-06",
   "psi": {
-    "construction": 2.473,
-    "edible_oil": 0.285,
-    "fish_meat": 0.366,
-    "flour": 0.473,
-    "groceries": 0.421,
+    "construction": 0.501,
+    "edible_oil": 0.278,
+    "fish_meat": 0.355,
+    "flour": 0.38,
+    "groceries": 0.253,
     "milk_powder": 0.253,
-    "pulses": 0.787,
-    "rice": 0.554,
-    "spices": 0.084,
-    "vegetables": 0.31
+    "pulses": 0.872,
+    "rice": 0.245,
+    "spices": 0.094,
+    "vegetables": 0.265
   },
   "thresholds": {
-    "construction": 1.894,
-    "edible_oil": 0.726,
-    "fish_meat": 0.872,
-    "flour": 1.278,
-    "groceries": 1.453,
-    "milk_powder": 1.101,
-    "pulses": 0.973,
-    "rice": 1.174,
-    "spices": 0.559,
-    "vegetables": 1.382
+    "construction": 1.837,
+    "edible_oil": 0.768,
+    "fish_meat": 0.929,
+    "flour": 1.249,
+    "groceries": 1.43,
+    "milk_powder": 1.066,
+    "pulses": 1.013,
+    "rice": 1.162,
+    "spices": 0.502,
+    "vegetables": 1.294
   },
-  "drifted": [
-    "construction"
-  ],
+  "drifted": [],
   "method": "PSI of 7-day changes, last 28 days vs previous year; threshold = 95% quantile of the category's own PSI over the last two years"
 }

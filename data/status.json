@@ -1,9 +1,9 @@
 {
-  "last_data_date": "2026-11-29",
-  "updated_at": "2026-11-29T16:52:11+00:00",
-  "products_today": 59,
-  "price_rows": 77501,
-  "model_version": 7,
+  "last_data_date": "2026-12-06",
+  "updated_at": "2026-12-06T16:57:22+00:00",
+  "products_today": 55,
+  "price_rows": 77611,
+  "model_version": 8,
   "model": "qlgbm_smooth",
   "health": "warming_up"
 }

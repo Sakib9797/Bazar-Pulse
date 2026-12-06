@@ -1,8 +1,8 @@
 {
-  "champion_version": 7,
+  "champion_version": 8,
   "model": "qlgbm_smooth",
-  "backtest_pinball": 2.1162,
-  "backtest_coverage": 0.908,
+  "backtest_pinball": 2.2083,
+  "backtest_coverage": 0.9,
   "live_rows": 0,
   "status": "warming_up"
 }

@@ -1,9 +1,9 @@
 {
- "origin_date": "2026-11-29",
- "model_version": 7,
+ "origin_date": "2026-12-06",
+ "model_version": 8,
  "model": "qlgbm_smooth",
  "coverage_target": 0.8,
- "generated_at": "2026-11-29T16:52:11+00:00",
+ "generated_at": "2026-12-06T16:57:22+00:00",
  "source": "Trading Corporation of Bangladesh (TCB) daily retail prices, Dhaka",
  "products": [
   {
@@ -12,44 +12,44 @@
    "name_bn": "আটা সাদা (খোলা)",
    "category": "flour",
    "unit": "kg",
-   "last_price": 50.0,
-   "last_seen": "2026-11-29",
+   "last_price": 48.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 49.12,
-     "mid": 50.0,
-     "high": 50.99,
-     "change_pct": 0.0,
-     "upside_pct": 1.98
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 48.72,
-     "mid": 50.0,
-     "high": 51.66,
+     "weeks": 1,
+     "low": 47.2,
+     "mid": 48.0,
+     "high": 48.87,
      "change_pct": 0.0,
-     "upside_pct": 3.32
+     "upside_pct": 1.81
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 48.43,
-     "mid": 50.0,
-     "high": 52.02,
+     "weeks": 2,
+     "low": 46.74,
+     "mid": 48.0,
+     "high": 49.2,
      "change_pct": 0.0,
-     "upside_pct": 4.04
+     "upside_pct": 2.5
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 48.28,
-     "mid": 50.0,
-     "high": 52.23,
+     "weeks": 3,
+     "low": 46.4,
+     "mid": 48.0,
+     "high": 49.5,
      "change_pct": 0.0,
-     "upside_pct": 4.46
+     "upside_pct": 3.12
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 46.28,
+     "mid": 48.0,
+     "high": 50.21,
+     "change_pct": 0.0,
+     "upside_pct": 4.6
     }
    ]
   },
@@ -60,43 +60,43 @@
    "category": "flour",
    "unit": "kg packet",
    "last_price": 67.5,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 67.18,
-     "mid": 67.5,
-     "high": 68.02,
-     "change_pct": 0.0,
-     "upside_pct": 0.77
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 67.09,
+     "weeks": 1,
+     "low": 67.29,
      "mid": 67.5,
-     "high": 68.22,
+     "high": 67.93,
      "change_pct": 0.0,
-     "upside_pct": 1.07
+     "upside_pct": 0.64
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 66.85,
+     "weeks": 2,
+     "low": 66.9,
      "mid": 67.5,
-     "high": 68.75,
+     "high": 68.18,
      "change_pct": 0.0,
-     "upside_pct": 1.85
+     "upside_pct": 1.01
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 66.68,
+     "weeks": 3,
+     "low": 66.5,
      "mid": 67.5,
-     "high": 68.99,
+     "high": 68.38,
      "change_pct": 0.0,
-     "upside_pct": 2.21
+     "upside_pct": 1.3
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 66.29,
+     "mid": 67.5,
+     "high": 68.64,
+     "change_pct": 0.0,
+     "upside_pct": 1.69
     }
    ]
   },
@@ -106,44 +106,44 @@
    "name_bn": "তেজপাতা",
    "category": "spices",
    "unit": "kg",
-   "last_price": 265.0,
-   "last_seen": "2026-11-29",
+   "last_price": 260.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 260.8,
-     "mid": 265.0,
-     "high": 276.92,
-     "change_pct": 0.0,
-     "upside_pct": 4.5
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 258.03,
-     "mid": 265.0,
-     "high": 280.47,
+     "weeks": 1,
+     "low": 252.91,
+     "mid": 260.0,
+     "high": 272.22,
      "change_pct": 0.0,
-     "upside_pct": 5.84
+     "upside_pct": 4.7
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 254.67,
-     "mid": 265.0,
-     "high": 283.96,
+     "weeks": 2,
+     "low": 249.87,
+     "mid": 260.0,
+     "high": 276.6,
      "change_pct": 0.0,
-     "upside_pct": 7.15
+     "upside_pct": 6.38
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 254.62,
-     "mid": 265.0,
-     "high": 284.88,
+     "weeks": 3,
+     "low": 247.66,
+     "mid": 260.0,
+     "high": 280.81,
      "change_pct": 0.0,
-     "upside_pct": 7.5
+     "upside_pct": 8.0
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 249.29,
+     "mid": 260.0,
+     "high": 281.85,
+     "change_pct": 0.0,
+     "upside_pct": 8.4
     }
    ]
   },
@@ -154,43 +154,43 @@
    "category": "fish_meat",
    "unit": "kg",
    "last_price": 825.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 824.43,
-     "mid": 825.0,
-     "high": 825.77,
-     "change_pct": 0.0,
-     "upside_pct": 0.09
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 824.11,
+     "weeks": 1,
+     "low": 816.75,
      "mid": 825.0,
-     "high": 825.78,
+     "high": 825.0,
      "change_pct": 0.0,
-     "upside_pct": 0.09
+     "upside_pct": 0.0
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 822.13,
+     "weeks": 2,
+     "low": 815.03,
      "mid": 825.0,
-     "high": 828.91,
+     "high": 830.86,
      "change_pct": 0.0,
-     "upside_pct": 0.47
+     "upside_pct": 0.71
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 821.4,
+     "weeks": 3,
+     "low": 812.71,
      "mid": 825.0,
-     "high": 831.1,
+     "high": 832.09,
      "change_pct": 0.0,
-     "upside_pct": 0.74
+     "upside_pct": 0.86
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 818.28,
+     "mid": 825.0,
+     "high": 847.23,
+     "change_pct": 0.0,
+     "upside_pct": 2.69
     }
    ]
   },
@@ -201,43 +201,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 5300.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 5142.99,
-     "mid": 5300.0,
-     "high": 5466.07,
-     "change_pct": 0.0,
-     "upside_pct": 3.13
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 5107.62,
+     "weeks": 1,
+     "low": 5211.33,
      "mid": 5300.0,
-     "high": 5555.43,
+     "high": 5446.62,
      "change_pct": 0.0,
-     "upside_pct": 4.82
+     "upside_pct": 2.77
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 5092.31,
-     "mid": 5300.0,
-     "high": 5633.59,
+     "weeks": 2,
+     "low": 5154.74,
+     "mid": 5300.05,
+     "high": 5532.46,
      "change_pct": 0.0,
-     "upside_pct": 6.29
+     "upside_pct": 4.39
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 5082.89,
-     "mid": 5300.0,
-     "high": 5665.72,
+     "weeks": 3,
+     "low": 5121.45,
+     "mid": 5300.05,
+     "high": 5608.54,
      "change_pct": 0.0,
-     "upside_pct": 6.9
+     "upside_pct": 5.82
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 5128.22,
+     "mid": 5300.05,
+     "high": 5850.89,
+     "change_pct": 0.0,
+     "upside_pct": 10.39
     }
    ]
   },
@@ -247,44 +247,44 @@
    "name_bn": "মুরগী (ব্রয়লার)",
    "category": "fish_meat",
    "unit": "kg",
-   "last_price": 180.0,
-   "last_seen": "2026-11-29",
+   "last_price": 172.5,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 173.03,
-     "mid": 180.0,
-     "high": 186.28,
-     "change_pct": 0.0,
-     "upside_pct": 3.49
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 170.81,
-     "mid": 179.95,
-     "high": 187.59,
+     "weeks": 1,
+     "low": 166.06,
+     "mid": 172.45,
+     "high": 180.48,
      "change_pct": -0.03,
-     "upside_pct": 4.22
+     "upside_pct": 4.63
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 168.75,
-     "mid": 179.95,
-     "high": 190.95,
-     "change_pct": -0.03,
-     "upside_pct": 6.08
+     "weeks": 2,
+     "low": 163.44,
+     "mid": 172.51,
+     "high": 184.07,
+     "change_pct": 0.01,
+     "upside_pct": 6.71
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 161.65,
+     "mid": 172.51,
+     "high": 187.38,
+     "change_pct": 0.01,
+     "upside_pct": 8.63
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 168.01,
-     "mid": 179.95,
-     "high": 192.19,
-     "change_pct": -0.03,
-     "upside_pct": 6.77
+     "low": 161.66,
+     "mid": 172.56,
+     "high": 192.01,
+     "change_pct": 0.03,
+     "upside_pct": 11.31
     }
    ]
   },
@@ -295,43 +295,43 @@
    "category": "fish_meat",
    "unit": "kg",
    "last_price": 675.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 669.81,
-     "mid": 675.0,
-     "high": 684.85,
-     "change_pct": 0.0,
-     "upside_pct": 1.46
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 662.2,
+     "weeks": 1,
+     "low": 668.98,
      "mid": 675.0,
-     "high": 685.96,
+     "high": 693.03,
      "change_pct": 0.0,
-     "upside_pct": 1.62
+     "upside_pct": 2.67
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 655.42,
+     "weeks": 2,
+     "low": 661.59,
      "mid": 675.0,
-     "high": 687.14,
+     "high": 694.48,
      "change_pct": 0.0,
-     "upside_pct": 1.8
+     "upside_pct": 2.89
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 654.55,
+     "weeks": 3,
+     "low": 656.81,
      "mid": 675.0,
-     "high": 687.68,
+     "high": 695.97,
      "change_pct": 0.0,
-     "upside_pct": 1.88
+     "upside_pct": 3.11
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 659.26,
+     "mid": 675.0,
+     "high": 719.89,
+     "change_pct": 0.0,
+     "upside_pct": 6.65
     }
    ]
   },
@@ -342,43 +342,43 @@
    "category": "pulses",
    "unit": "kg",
    "last_price": 115.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 112.68,
-     "mid": 115.0,
-     "high": 116.97,
-     "change_pct": 0.0,
-     "upside_pct": 1.71
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 111.1,
+     "weeks": 1,
+     "low": 113.37,
      "mid": 115.0,
-     "high": 118.1,
+     "high": 117.32,
      "change_pct": 0.0,
-     "upside_pct": 2.7
+     "upside_pct": 2.02
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 110.15,
+     "weeks": 2,
+     "low": 111.58,
      "mid": 115.0,
-     "high": 119.27,
+     "high": 118.55,
      "change_pct": 0.0,
-     "upside_pct": 3.71
+     "upside_pct": 3.09
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 109.21,
+     "weeks": 3,
+     "low": 109.56,
      "mid": 115.0,
-     "high": 120.55,
+     "high": 119.32,
      "change_pct": 0.0,
-     "upside_pct": 4.83
+     "upside_pct": 3.76
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 107.8,
+     "mid": 115.0,
+     "high": 120.6,
+     "change_pct": 0.0,
+     "upside_pct": 4.87
     }
    ]
   },
@@ -388,44 +388,44 @@
    "name_bn": "দারুচিনি",
    "category": "spices",
    "unit": "kg",
-   "last_price": 600.0,
-   "last_seen": "2026-11-29",
+   "last_price": 625.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 582.76,
-     "mid": 600.0,
-     "high": 600.0,
-     "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 580.48,
-     "mid": 600.0,
-     "high": 605.72,
-     "change_pct": 0.0,
-     "upside_pct": 0.95
+     "weeks": 1,
+     "low": 607.02,
+     "mid": 624.62,
+     "high": 626.23,
+     "change_pct": -0.06,
+     "upside_pct": 0.2
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 577.4,
-     "mid": 600.0,
-     "high": 611.26,
-     "change_pct": 0.0,
-     "upside_pct": 1.88
+     "weeks": 2,
+     "low": 602.81,
+     "mid": 624.61,
+     "high": 632.05,
+     "change_pct": -0.06,
+     "upside_pct": 1.13
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 600.58,
+     "mid": 624.61,
+     "high": 634.62,
+     "change_pct": -0.06,
+     "upside_pct": 1.54
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 576.28,
-     "mid": 600.0,
-     "high": 613.31,
+     "low": 600.94,
+     "mid": 625.0,
+     "high": 651.65,
      "change_pct": 0.0,
-     "upside_pct": 2.22
+     "upside_pct": 4.26
     }
    ]
   },
@@ -435,44 +435,44 @@
    "name_bn": "লবঙ্গ",
    "category": "spices",
    "unit": "kg",
-   "last_price": 1700.0,
-   "last_seen": "2026-11-29",
+   "last_price": 1750.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 1616.8,
-     "mid": 1700.0,
-     "high": 1715.05,
-     "change_pct": 0.0,
-     "upside_pct": 0.89
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 1584.53,
-     "mid": 1700.0,
-     "high": 1731.8,
-     "change_pct": 0.0,
-     "upside_pct": 1.87
+     "weeks": 1,
+     "low": 1669.6,
+     "mid": 1749.64,
+     "high": 1772.7,
+     "change_pct": -0.02,
+     "upside_pct": 1.3
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 1577.99,
-     "mid": 1700.0,
-     "high": 1747.75,
-     "change_pct": 0.0,
-     "upside_pct": 2.81
+     "weeks": 2,
+     "low": 1655.4,
+     "mid": 1749.34,
+     "high": 1787.13,
+     "change_pct": -0.04,
+     "upside_pct": 2.12
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 1649.41,
+     "mid": 1749.34,
+     "high": 1797.25,
+     "change_pct": -0.04,
+     "upside_pct": 2.7
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 1575.52,
-     "mid": 1700.0,
-     "high": 1751.37,
-     "change_pct": 0.0,
-     "upside_pct": 3.02
+     "low": 1650.0,
+     "mid": 1749.69,
+     "high": 1862.32,
+     "change_pct": -0.02,
+     "upside_pct": 6.42
     }
    ]
   },
@@ -483,43 +483,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 225.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-13",
      "weeks": 1,
      "low": 222.83,
      "mid": 225.0,
-     "high": 236.61,
+     "high": 230.73,
      "change_pct": 0.0,
-     "upside_pct": 5.16
-    },
-    {
-     "date": "2026-12-13",
-     "weeks": 2,
-     "low": 220.67,
-     "mid": 225.0,
-     "high": 238.72,
-     "change_pct": 0.0,
-     "upside_pct": 6.1
+     "upside_pct": 2.55
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 218.14,
-     "mid": 225.0,
-     "high": 240.75,
-     "change_pct": 0.0,
-     "upside_pct": 7.0
+     "weeks": 2,
+     "low": 220.29,
+     "mid": 225.16,
+     "high": 232.28,
+     "change_pct": 0.07,
+     "upside_pct": 3.24
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 218.39,
+     "mid": 225.16,
+     "high": 234.6,
+     "change_pct": 0.07,
+     "upside_pct": 4.27
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 218.05,
-     "mid": 225.0,
-     "high": 240.11,
-     "change_pct": 0.0,
-     "upside_pct": 6.72
+     "low": 218.75,
+     "mid": 225.16,
+     "high": 235.95,
+     "change_pct": 0.07,
+     "upside_pct": 4.87
     }
    ]
   },
@@ -529,44 +529,44 @@
    "name_bn": "শসা",
    "category": "vegetables",
    "unit": "kg",
-   "last_price": 65.0,
-   "last_seen": "2026-11-29",
+   "last_price": 70.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 59.57,
-     "mid": 65.08,
-     "high": 79.23,
-     "change_pct": 0.12,
-     "upside_pct": 21.89
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 57.72,
-     "mid": 65.35,
-     "high": 83.17,
-     "change_pct": 0.54,
-     "upside_pct": 27.95
+     "weeks": 1,
+     "low": 62.39,
+     "mid": 70.07,
+     "high": 84.02,
+     "change_pct": 0.1,
+     "upside_pct": 20.03
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 56.57,
-     "mid": 65.37,
-     "high": 86.56,
-     "change_pct": 0.57,
-     "upside_pct": 33.17
+     "weeks": 2,
+     "low": 60.33,
+     "mid": 70.11,
+     "high": 88.02,
+     "change_pct": 0.16,
+     "upside_pct": 25.74
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 59.38,
+     "mid": 70.11,
+     "high": 91.29,
+     "change_pct": 0.16,
+     "upside_pct": 30.41
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 55.92,
-     "mid": 65.37,
-     "high": 86.86,
-     "change_pct": 0.57,
-     "upside_pct": 33.63
+     "low": 56.67,
+     "mid": 70.05,
+     "high": 89.12,
+     "change_pct": 0.07,
+     "upside_pct": 27.31
     }
    ]
   },
@@ -577,43 +577,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 650.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 627.65,
-     "mid": 650.0,
-     "high": 669.46,
-     "change_pct": 0.0,
-     "upside_pct": 2.99
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 616.82,
+     "weeks": 1,
+     "low": 625.28,
      "mid": 650.0,
-     "high": 674.34,
+     "high": 669.38,
      "change_pct": 0.0,
-     "upside_pct": 3.74
+     "upside_pct": 2.98
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 610.56,
-     "mid": 650.0,
-     "high": 676.99,
-     "change_pct": 0.0,
-     "upside_pct": 4.15
+     "weeks": 2,
+     "low": 613.13,
+     "mid": 649.9,
+     "high": 671.23,
+     "change_pct": -0.02,
+     "upside_pct": 3.27
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 606.53,
+     "mid": 649.9,
+     "high": 673.97,
+     "change_pct": -0.02,
+     "upside_pct": 3.69
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 605.55,
-     "mid": 650.0,
-     "high": 677.66,
-     "change_pct": 0.0,
-     "upside_pct": 4.26
+     "low": 595.11,
+     "mid": 649.9,
+     "high": 701.2,
+     "change_pct": -0.02,
+     "upside_pct": 7.88
     }
    ]
   },
@@ -624,43 +624,43 @@
    "category": "groceries",
    "unit": "kg",
    "last_price": 450.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 446.91,
-     "mid": 450.0,
-     "high": 455.94,
-     "change_pct": 0.0,
-     "upside_pct": 1.32
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 444.97,
+     "weeks": 1,
+     "low": 448.97,
      "mid": 450.0,
-     "high": 460.88,
+     "high": 455.36,
      "change_pct": 0.0,
-     "upside_pct": 2.42
+     "upside_pct": 1.19
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 443.0,
+     "weeks": 2,
+     "low": 445.62,
      "mid": 450.0,
-     "high": 465.58,
+     "high": 458.69,
      "change_pct": 0.0,
-     "upside_pct": 3.46
+     "upside_pct": 1.93
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 442.68,
+     "weeks": 3,
+     "low": 443.88,
      "mid": 450.0,
-     "high": 463.28,
+     "high": 461.74,
      "change_pct": 0.0,
-     "upside_pct": 2.95
+     "upside_pct": 2.61
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 444.57,
+     "mid": 450.0,
+     "high": 466.25,
+     "change_pct": 0.0,
+     "upside_pct": 3.61
     }
    ]
   },
@@ -671,43 +671,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 415.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 406.57,
-     "mid": 415.0,
-     "high": 421.46,
-     "change_pct": 0.0,
-     "upside_pct": 1.56
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 402.03,
+     "weeks": 1,
+     "low": 408.74,
      "mid": 415.0,
-     "high": 422.05,
+     "high": 420.67,
      "change_pct": 0.0,
-     "upside_pct": 1.7
+     "upside_pct": 1.37
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 397.43,
+     "weeks": 2,
+     "low": 404.41,
      "mid": 415.0,
-     "high": 421.52,
+     "high": 421.73,
      "change_pct": 0.0,
-     "upside_pct": 1.57
+     "upside_pct": 1.62
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 395.56,
+     "weeks": 3,
+     "low": 399.93,
      "mid": 415.0,
-     "high": 420.8,
+     "high": 422.79,
      "change_pct": 0.0,
-     "upside_pct": 1.4
+     "upside_pct": 1.88
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 399.15,
+     "mid": 415.0,
+     "high": 434.84,
+     "change_pct": 0.0,
+     "upside_pct": 4.78
     }
    ]
   },
@@ -718,43 +718,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 350.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 339.18,
-     "mid": 350.0,
-     "high": 360.67,
-     "change_pct": 0.0,
-     "upside_pct": 3.05
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 335.57,
+     "weeks": 1,
+     "low": 341.13,
      "mid": 350.0,
-     "high": 363.44,
+     "high": 357.24,
      "change_pct": 0.0,
-     "upside_pct": 3.84
+     "upside_pct": 2.07
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 332.26,
+     "weeks": 2,
+     "low": 337.02,
      "mid": 350.0,
-     "high": 365.13,
+     "high": 358.7,
      "change_pct": 0.0,
-     "upside_pct": 4.32
+     "upside_pct": 2.49
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 331.28,
+     "weeks": 3,
+     "low": 333.74,
      "mid": 350.0,
-     "high": 364.33,
+     "high": 362.09,
      "change_pct": 0.0,
-     "upside_pct": 4.09
+     "upside_pct": 3.45
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 334.21,
+     "mid": 350.0,
+     "high": 365.76,
+     "change_pct": 0.0,
+     "upside_pct": 4.5
     }
    ]
   },
@@ -764,44 +764,44 @@
    "name_bn": "ডিম (ফার্ম)",
    "category": "groceries",
    "unit": "hali (4 eggs)",
-   "last_price": 43.5,
-   "last_seen": "2026-11-29",
+   "last_price": 45.5,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 41.37,
-     "mid": 43.5,
-     "high": 45.07,
-     "change_pct": 0.0,
-     "upside_pct": 3.61
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 40.36,
-     "mid": 43.49,
-     "high": 45.62,
+     "weeks": 1,
+     "low": 43.42,
+     "mid": 45.49,
+     "high": 47.19,
      "change_pct": -0.02,
-     "upside_pct": 4.87
+     "upside_pct": 3.71
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 39.95,
-     "mid": 43.49,
-     "high": 46.28,
-     "change_pct": -0.02,
-     "upside_pct": 6.39
+     "weeks": 2,
+     "low": 42.81,
+     "mid": 45.48,
+     "high": 47.84,
+     "change_pct": -0.04,
+     "upside_pct": 5.14
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 42.27,
+     "mid": 45.48,
+     "high": 48.57,
+     "change_pct": -0.04,
+     "upside_pct": 6.75
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 39.72,
-     "mid": 43.49,
-     "high": 46.67,
-     "change_pct": -0.02,
-     "upside_pct": 7.29
+     "low": 42.54,
+     "mid": 45.46,
+     "high": 49.85,
+     "change_pct": -0.09,
+     "upside_pct": 9.56
     }
    ]
   },
@@ -811,44 +811,44 @@
    "name_bn": "বেগুন",
    "category": "vegetables",
    "unit": "kg",
-   "last_price": 80.0,
-   "last_seen": "2026-11-29",
+   "last_price": 90.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 71.66,
-     "mid": 80.13,
-     "high": 97.05,
-     "change_pct": 0.16,
-     "upside_pct": 21.31
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 70.24,
-     "mid": 80.44,
-     "high": 101.79,
-     "change_pct": 0.55,
-     "upside_pct": 27.24
+     "weeks": 1,
+     "low": 78.56,
+     "mid": 90.0,
+     "high": 105.09,
+     "change_pct": 0.0,
+     "upside_pct": 16.77
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 68.89,
-     "mid": 80.48,
-     "high": 105.69,
-     "change_pct": 0.6,
-     "upside_pct": 32.11
+     "weeks": 2,
+     "low": 76.08,
+     "mid": 90.12,
+     "high": 110.72,
+     "change_pct": 0.13,
+     "upside_pct": 23.02
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 74.34,
+     "mid": 90.12,
+     "high": 115.74,
+     "change_pct": 0.13,
+     "upside_pct": 28.6
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 68.22,
-     "mid": 80.48,
-     "high": 106.74,
-     "change_pct": 0.6,
-     "upside_pct": 33.42
+     "low": 69.46,
+     "mid": 90.04,
+     "high": 114.14,
+     "change_pct": 0.04,
+     "upside_pct": 26.82
     }
    ]
   },
@@ -858,44 +858,44 @@
    "name_bn": "রসুন (আমদানি)",
    "category": "spices",
    "unit": "kg",
-   "last_price": 190.0,
-   "last_seen": "2026-11-29",
+   "last_price": 170.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 181.03,
-     "mid": 190.0,
-     "high": 202.42,
-     "change_pct": 0.0,
-     "upside_pct": 6.54
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 178.15,
-     "mid": 190.08,
-     "high": 206.95,
-     "change_pct": 0.04,
-     "upside_pct": 8.92
+     "weeks": 1,
+     "low": 163.43,
+     "mid": 170.02,
+     "high": 181.43,
+     "change_pct": 0.01,
+     "upside_pct": 6.72
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 176.04,
-     "mid": 189.95,
-     "high": 209.19,
-     "change_pct": -0.03,
-     "upside_pct": 10.1
+     "weeks": 2,
+     "low": 160.91,
+     "mid": 170.02,
+     "high": 187.2,
+     "change_pct": 0.01,
+     "upside_pct": 10.12
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 159.34,
+     "mid": 170.02,
+     "high": 189.81,
+     "change_pct": 0.01,
+     "upside_pct": 11.65
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 175.37,
-     "mid": 189.95,
-     "high": 210.57,
-     "change_pct": -0.03,
-     "upside_pct": 10.83
+     "low": 157.65,
+     "mid": 170.0,
+     "high": 190.5,
+     "change_pct": 0.0,
+     "upside_pct": 12.06
     }
    ]
   },
@@ -906,43 +906,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 120.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 109.64,
-     "mid": 120.0,
-     "high": 125.93,
-     "change_pct": 0.0,
-     "upside_pct": 4.94
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 106.67,
-     "mid": 119.96,
-     "high": 126.95,
-     "change_pct": -0.03,
-     "upside_pct": 5.79
+     "weeks": 1,
+     "low": 110.94,
+     "mid": 120.02,
+     "high": 127.0,
+     "change_pct": 0.02,
+     "upside_pct": 5.83
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 105.44,
-     "mid": 119.96,
-     "high": 129.9,
-     "change_pct": -0.03,
-     "upside_pct": 8.25
+     "weeks": 2,
+     "low": 108.27,
+     "mid": 120.02,
+     "high": 128.19,
+     "change_pct": 0.02,
+     "upside_pct": 6.82
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 107.45,
+     "mid": 120.02,
+     "high": 129.84,
+     "change_pct": 0.02,
+     "upside_pct": 8.2
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 103.82,
-     "mid": 119.96,
-     "high": 130.74,
-     "change_pct": -0.03,
-     "upside_pct": 8.95
+     "low": 102.96,
+     "mid": 120.0,
+     "high": 131.87,
+     "change_pct": 0.0,
+     "upside_pct": 9.89
     }
    ]
   },
@@ -952,44 +952,44 @@
    "name_bn": "আদা (আমদানি)",
    "category": "spices",
    "unit": "kg",
-   "last_price": 165.0,
-   "last_seen": "2026-11-29",
+   "last_price": 150.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 150.97,
-     "mid": 165.0,
-     "high": 176.8,
-     "change_pct": 0.0,
-     "upside_pct": 7.15
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 148.48,
-     "mid": 164.95,
-     "high": 180.2,
-     "change_pct": -0.03,
-     "upside_pct": 9.21
+     "weeks": 1,
+     "low": 138.71,
+     "mid": 149.94,
+     "high": 161.35,
+     "change_pct": -0.04,
+     "upside_pct": 7.57
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 147.74,
-     "mid": 164.95,
-     "high": 182.89,
-     "change_pct": -0.03,
-     "upside_pct": 10.84
+     "weeks": 2,
+     "low": 136.24,
+     "mid": 149.94,
+     "high": 163.88,
+     "change_pct": -0.04,
+     "upside_pct": 9.25
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 135.28,
+     "mid": 149.94,
+     "high": 165.41,
+     "change_pct": -0.04,
+     "upside_pct": 10.27
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 147.28,
-     "mid": 164.95,
-     "high": 183.82,
-     "change_pct": -0.03,
-     "upside_pct": 11.41
+     "low": 132.39,
+     "mid": 150.0,
+     "high": 167.8,
+     "change_pct": 0.0,
+     "upside_pct": 11.87
     }
    ]
   },
@@ -1000,43 +1000,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 125.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 113.46,
-     "mid": 125.03,
-     "high": 142.12,
-     "change_pct": 0.02,
-     "upside_pct": 13.7
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 110.09,
-     "mid": 125.13,
-     "high": 147.12,
-     "change_pct": 0.1,
-     "upside_pct": 17.7
+     "weeks": 1,
+     "low": 115.06,
+     "mid": 125.0,
+     "high": 134.17,
+     "change_pct": 0.0,
+     "upside_pct": 7.34
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 109.6,
-     "mid": 125.23,
-     "high": 148.22,
-     "change_pct": 0.18,
-     "upside_pct": 18.58
+     "weeks": 2,
+     "low": 113.17,
+     "mid": 124.99,
+     "high": 137.68,
+     "change_pct": -0.01,
+     "upside_pct": 10.14
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 111.51,
+     "mid": 124.99,
+     "high": 140.51,
+     "change_pct": -0.01,
+     "upside_pct": 12.41
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 108.78,
-     "mid": 125.23,
-     "high": 148.75,
-     "change_pct": 0.18,
-     "upside_pct": 19.0
+     "low": 98.21,
+     "mid": 125.01,
+     "high": 147.05,
+     "change_pct": 0.01,
+     "upside_pct": 17.64
     }
    ]
   },
@@ -1046,44 +1046,44 @@
    "name_bn": "কাঁচামরিচ",
    "category": "vegetables",
    "unit": "kg",
-   "last_price": 100.0,
-   "last_seen": "2026-11-29",
+   "last_price": 85.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 88.4,
-     "mid": 100.12,
-     "high": 137.71,
-     "change_pct": 0.12,
-     "upside_pct": 37.71
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 86.06,
-     "mid": 100.51,
-     "high": 145.93,
-     "change_pct": 0.51,
-     "upside_pct": 45.93
+     "weeks": 1,
+     "low": 74.5,
+     "mid": 85.03,
+     "high": 114.28,
+     "change_pct": 0.04,
+     "upside_pct": 34.45
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 84.59,
-     "mid": 100.55,
-     "high": 152.61,
-     "change_pct": 0.55,
-     "upside_pct": 52.61
+     "weeks": 2,
+     "low": 72.53,
+     "mid": 85.15,
+     "high": 127.4,
+     "change_pct": 0.18,
+     "upside_pct": 49.88
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 72.06,
+     "mid": 85.15,
+     "high": 133.7,
+     "change_pct": 0.18,
+     "upside_pct": 57.29
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 83.77,
-     "mid": 100.55,
-     "high": 153.17,
-     "change_pct": 0.55,
-     "upside_pct": 53.17
+     "low": 64.88,
+     "mid": 85.08,
+     "high": 126.41,
+     "change_pct": 0.09,
+     "upside_pct": 48.72
     }
    ]
   },
@@ -1097,40 +1097,40 @@
    "last_seen": "2026-11-29",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 1360.16,
-     "mid": 1400.0,
-     "high": 1427.43,
-     "change_pct": 0.0,
-     "upside_pct": 1.96
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 1346.28,
+     "weeks": 1,
+     "low": 1364.23,
      "mid": 1400.0,
-     "high": 1444.12,
+     "high": 1447.11,
      "change_pct": 0.0,
-     "upside_pct": 3.15
+     "upside_pct": 3.36
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 1329.29,
-     "mid": 1400.0,
-     "high": 1471.55,
-     "change_pct": 0.0,
-     "upside_pct": 5.11
+     "weeks": 2,
+     "low": 1339.52,
+     "mid": 1400.64,
+     "high": 1486.69,
+     "change_pct": 0.05,
+     "upside_pct": 6.19
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 1316.42,
+     "mid": 1400.64,
+     "high": 1523.43,
+     "change_pct": 0.05,
+     "upside_pct": 8.82
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 1319.18,
-     "mid": 1400.0,
-     "high": 1479.8,
-     "change_pct": 0.0,
-     "upside_pct": 5.7
+     "low": 1308.71,
+     "mid": 1401.52,
+     "high": 1571.38,
+     "change_pct": 0.11,
+     "upside_pct": 12.24
     }
    ]
   },
@@ -1141,43 +1141,43 @@
    "category": "vegetables",
    "unit": "hali (4 pcs)",
    "last_price": 25.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 23.37,
-     "mid": 25.01,
-     "high": 26.32,
-     "change_pct": 0.04,
-     "upside_pct": 5.28
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 22.8,
+     "weeks": 1,
+     "low": 23.18,
      "mid": 25.02,
-     "high": 26.82,
+     "high": 26.04,
      "change_pct": 0.08,
-     "upside_pct": 7.28
+     "upside_pct": 4.16
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 22.35,
-     "mid": 25.12,
-     "high": 27.46,
-     "change_pct": 0.48,
-     "upside_pct": 9.84
+     "weeks": 2,
+     "low": 22.67,
+     "mid": 25.05,
+     "high": 26.48,
+     "change_pct": 0.2,
+     "upside_pct": 5.92
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 22.07,
+     "mid": 25.05,
+     "high": 27.12,
+     "change_pct": 0.2,
+     "upside_pct": 8.48
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 22.0,
-     "mid": 25.12,
-     "high": 27.53,
-     "change_pct": 0.48,
-     "upside_pct": 10.12
+     "low": 21.21,
+     "mid": 25.02,
+     "high": 27.18,
+     "change_pct": 0.08,
+     "upside_pct": 8.72
     }
    ]
   },
@@ -1188,21 +1188,12 @@
    "category": "pulses",
    "unit": "kg",
    "last_price": 67.5,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 65.89,
-     "mid": 67.5,
-     "high": 67.5,
-     "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 65.31,
+     "weeks": 1,
+     "low": 66.62,
      "mid": 67.5,
      "high": 67.5,
      "change_pct": 0.0,
@@ -1210,21 +1201,30 @@
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 64.92,
+     "weeks": 2,
+     "low": 65.73,
      "mid": 67.5,
-     "high": 67.83,
+     "high": 67.5,
      "change_pct": 0.0,
-     "upside_pct": 0.49
+     "upside_pct": 0.0
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 64.83,
+     "weeks": 3,
+     "low": 65.2,
      "mid": 67.5,
-     "high": 68.02,
+     "high": 67.77,
      "change_pct": 0.0,
-     "upside_pct": 0.77
+     "upside_pct": 0.4
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 65.05,
+     "mid": 67.5,
+     "high": 69.36,
+     "change_pct": 0.0,
+     "upside_pct": 2.76
     }
    ]
   },
@@ -1235,30 +1235,21 @@
    "category": "pulses",
    "unit": "kg",
    "last_price": 95.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 94.33,
-     "mid": 95.0,
-     "high": 95.09,
-     "change_pct": 0.0,
-     "upside_pct": 0.09
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 93.8,
+     "weeks": 1,
+     "low": 94.42,
      "mid": 95.0,
-     "high": 95.0,
+     "high": 95.01,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.01
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 93.46,
+     "weeks": 2,
+     "low": 93.51,
      "mid": 95.0,
      "high": 95.0,
      "change_pct": 0.0,
@@ -1266,12 +1257,21 @@
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 93.21,
+     "weeks": 3,
+     "low": 93.02,
      "mid": 95.0,
      "high": 95.0,
      "change_pct": 0.0,
      "upside_pct": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 93.1,
+     "mid": 95.0,
+     "high": 95.19,
+     "change_pct": 0.0,
+     "upside_pct": 0.2
     }
    ]
   },
@@ -1282,43 +1282,43 @@
    "category": "pulses",
    "unit": "kg",
    "last_price": 117.5,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 116.47,
-     "mid": 117.5,
-     "high": 118.13,
-     "change_pct": 0.0,
-     "upside_pct": 0.54
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 115.7,
+     "weeks": 1,
+     "low": 115.72,
      "mid": 117.5,
-     "high": 118.68,
+     "high": 117.93,
      "change_pct": 0.0,
-     "upside_pct": 1.0
+     "upside_pct": 0.37
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 115.14,
+     "weeks": 2,
+     "low": 114.79,
      "mid": 117.5,
-     "high": 118.87,
+     "high": 117.97,
      "change_pct": 0.0,
-     "upside_pct": 1.17
+     "upside_pct": 0.4
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 114.89,
+     "weeks": 3,
+     "low": 113.86,
      "mid": 117.5,
-     "high": 119.23,
+     "high": 118.27,
      "change_pct": 0.0,
-     "upside_pct": 1.47
+     "upside_pct": 0.66
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 114.77,
+     "mid": 117.5,
+     "high": 118.66,
+     "change_pct": 0.0,
+     "upside_pct": 0.99
     }
    ]
   },
@@ -1329,43 +1329,43 @@
    "category": "pulses",
    "unit": "kg",
    "last_price": 155.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 152.76,
-     "mid": 155.0,
-     "high": 156.09,
-     "change_pct": 0.0,
-     "upside_pct": 0.7
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 152.54,
+     "weeks": 1,
+     "low": 154.64,
      "mid": 155.0,
-     "high": 156.82,
+     "high": 156.06,
      "change_pct": 0.0,
-     "upside_pct": 1.17
+     "upside_pct": 0.68
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 152.34,
+     "weeks": 2,
+     "low": 154.21,
      "mid": 155.0,
-     "high": 157.52,
+     "high": 157.4,
      "change_pct": 0.0,
-     "upside_pct": 1.63
+     "upside_pct": 1.55
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 152.24,
+     "weeks": 3,
+     "low": 154.13,
      "mid": 155.0,
-     "high": 157.92,
+     "high": 157.32,
      "change_pct": 0.0,
-     "upside_pct": 1.88
+     "upside_pct": 1.5
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 152.79,
+     "mid": 155.0,
+     "high": 158.93,
+     "change_pct": 0.0,
+     "upside_pct": 2.54
     }
    ]
   },
@@ -1376,43 +1376,43 @@
    "category": "pulses",
    "unit": "kg",
    "last_price": 150.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-13",
      "weeks": 1,
      "low": 149.44,
      "mid": 150.0,
-     "high": 150.0,
+     "high": 153.66,
      "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
-     "date": "2026-12-13",
-     "weeks": 2,
-     "low": 148.03,
-     "mid": 150.0,
-     "high": 151.28,
-     "change_pct": 0.0,
-     "upside_pct": 0.85
+     "upside_pct": 2.44
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 146.59,
+     "weeks": 2,
+     "low": 147.55,
      "mid": 150.0,
-     "high": 152.82,
+     "high": 155.8,
      "change_pct": 0.0,
-     "upside_pct": 1.88
+     "upside_pct": 3.87
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 146.32,
+     "weeks": 3,
+     "low": 146.21,
      "mid": 150.0,
-     "high": 153.27,
+     "high": 156.2,
      "change_pct": 0.0,
-     "upside_pct": 2.18
+     "upside_pct": 4.13
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 143.12,
+     "mid": 150.0,
+     "high": 161.27,
+     "change_pct": 0.0,
+     "upside_pct": 7.51
     }
    ]
   },
@@ -1422,44 +1422,44 @@
    "name_bn": "ময়দা (খোলা)",
    "category": "flour",
    "unit": "kg",
-   "last_price": 70.0,
-   "last_seen": "2026-11-29",
+   "last_price": 67.5,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 68.77,
-     "mid": 70.0,
-     "high": 71.91,
-     "change_pct": 0.0,
-     "upside_pct": 2.73
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 68.09,
-     "mid": 70.0,
-     "high": 73.6,
+     "weeks": 1,
+     "low": 66.55,
+     "mid": 67.5,
+     "high": 68.93,
      "change_pct": 0.0,
-     "upside_pct": 5.14
+     "upside_pct": 2.12
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 67.12,
-     "mid": 70.0,
-     "high": 74.55,
+     "weeks": 2,
+     "low": 65.98,
+     "mid": 67.5,
+     "high": 69.57,
      "change_pct": 0.0,
-     "upside_pct": 6.5
+     "upside_pct": 3.07
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 66.84,
-     "mid": 70.0,
-     "high": 74.96,
+     "weeks": 3,
+     "low": 65.35,
+     "mid": 67.5,
+     "high": 70.01,
      "change_pct": 0.0,
-     "upside_pct": 7.09
+     "upside_pct": 3.72
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 65.09,
+     "mid": 67.5,
+     "high": 70.38,
+     "change_pct": 0.0,
+     "upside_pct": 4.27
     }
    ]
   },
@@ -1470,43 +1470,43 @@
    "category": "flour",
    "unit": "kg packet",
    "last_price": 87.5,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 87.13,
-     "mid": 87.5,
-     "high": 89.14,
-     "change_pct": 0.0,
-     "upside_pct": 1.87
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 86.83,
+     "weeks": 1,
+     "low": 87.16,
      "mid": 87.5,
-     "high": 89.89,
+     "high": 88.06,
      "change_pct": 0.0,
-     "upside_pct": 2.73
+     "upside_pct": 0.64
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 86.33,
+     "weeks": 2,
+     "low": 86.54,
      "mid": 87.5,
-     "high": 90.13,
+     "high": 88.95,
      "change_pct": 0.0,
-     "upside_pct": 3.01
+     "upside_pct": 1.66
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 86.14,
+     "weeks": 3,
+     "low": 85.92,
      "mid": 87.5,
-     "high": 90.6,
+     "high": 89.18,
      "change_pct": 0.0,
-     "upside_pct": 3.54
+     "upside_pct": 1.92
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 84.75,
+     "mid": 87.5,
+     "high": 88.99,
+     "change_pct": 0.0,
+     "upside_pct": 1.7
     }
    ]
   },
@@ -1517,43 +1517,43 @@
    "category": "milk_powder",
    "unit": "1 kg packet",
    "last_price": 900.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 900.0,
-     "mid": 900.0,
-     "high": 900.0,
-     "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 899.92,
+     "weeks": 1,
+     "low": 899.35,
      "mid": 900.0,
-     "high": 900.0,
+     "high": 902.6,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.29
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 900.0,
+     "weeks": 2,
+     "low": 899.28,
      "mid": 900.0,
-     "high": 900.0,
+     "high": 902.01,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.22
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 900.0,
+     "mid": 900.0,
+     "high": 901.69,
+     "change_pct": 0.0,
+     "upside_pct": 0.19
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
      "low": 900.0,
      "mid": 900.0,
-     "high": 900.0,
+     "high": 902.58,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.29
     }
    ]
   },
@@ -1564,43 +1564,43 @@
    "category": "milk_powder",
    "unit": "1 kg packet",
    "last_price": 925.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 920.92,
-     "mid": 925.0,
-     "high": 925.0,
-     "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 920.82,
+     "weeks": 1,
+     "low": 917.27,
      "mid": 925.0,
-     "high": 927.49,
+     "high": 926.39,
      "change_pct": 0.0,
-     "upside_pct": 0.27
+     "upside_pct": 0.15
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 921.39,
+     "weeks": 2,
+     "low": 917.44,
      "mid": 925.0,
-     "high": 926.26,
+     "high": 925.74,
      "change_pct": 0.0,
-     "upside_pct": 0.14
+     "upside_pct": 0.08
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 921.52,
+     "weeks": 3,
+     "low": 917.69,
      "mid": 925.0,
-     "high": 926.88,
+     "high": 926.17,
      "change_pct": 0.0,
-     "upside_pct": 0.2
+     "upside_pct": 0.13
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 921.73,
+     "mid": 925.0,
+     "high": 928.3,
+     "change_pct": 0.0,
+     "upside_pct": 0.36
     }
    ]
   },
@@ -1611,28 +1611,28 @@
    "category": "milk_powder",
    "unit": "1 kg packet",
    "last_price": 910.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 909.95,
-     "mid": 910.0,
-     "high": 910.65,
-     "change_pct": 0.0,
-     "upside_pct": 0.07
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
+     "weeks": 1,
      "low": 910.0,
      "mid": 910.0,
-     "high": 910.65,
+     "high": 910.21,
      "change_pct": 0.0,
-     "upside_pct": 0.07
+     "upside_pct": 0.02
     },
     {
      "date": "2026-12-20",
+     "weeks": 2,
+     "low": 910.0,
+     "mid": 910.0,
+     "high": 910.09,
+     "change_pct": 0.0,
+     "upside_pct": 0.01
+    },
+    {
+     "date": "2026-12-27",
      "weeks": 3,
      "low": 910.0,
      "mid": 910.0,
@@ -1641,13 +1641,13 @@
      "upside_pct": 0.0
     },
     {
-     "date": "2026-12-27",
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 910.0,
+     "low": 908.2,
      "mid": 910.0,
-     "high": 910.0,
+     "high": 910.3,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.03
     }
    ]
   },
@@ -1658,19 +1658,19 @@
    "category": "milk_powder",
    "unit": "1 kg packet",
    "last_price": 915.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-13",
      "weeks": 1,
      "low": 915.0,
      "mid": 915.0,
-     "high": 915.0,
+     "high": 915.02,
      "change_pct": 0.0,
      "upside_pct": 0.0
     },
     {
-     "date": "2026-12-13",
+     "date": "2026-12-20",
      "weeks": 2,
      "low": 915.0,
      "mid": 915.0,
@@ -1679,7 +1679,7 @@
      "upside_pct": 0.0
     },
     {
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "weeks": 3,
      "low": 915.0,
      "mid": 915.0,
@@ -1688,13 +1688,13 @@
      "upside_pct": 0.0
     },
     {
-     "date": "2026-12-27",
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 915.0,
+     "low": 914.91,
      "mid": 915.0,
-     "high": 915.0,
+     "high": 915.86,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.09
     }
    ]
   },
@@ -1705,43 +1705,43 @@
    "category": "construction",
    "unit": "metric ton",
    "last_price": 87000.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 85186.79,
-     "mid": 87034.36,
-     "high": 88516.74,
-     "change_pct": 0.04,
-     "upside_pct": 1.74
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 84465.03,
-     "mid": 87034.36,
-     "high": 89335.02,
-     "change_pct": 0.04,
-     "upside_pct": 2.68
+     "weeks": 1,
+     "low": 85632.83,
+     "mid": 87000.02,
+     "high": 88343.0,
+     "change_pct": 0.0,
+     "upside_pct": 1.54
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 84069.94,
-     "mid": 87034.36,
-     "high": 89920.83,
-     "change_pct": 0.04,
-     "upside_pct": 3.36
+     "weeks": 2,
+     "low": 84675.37,
+     "mid": 87000.65,
+     "high": 89445.82,
+     "change_pct": 0.0,
+     "upside_pct": 2.81
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 83967.52,
+     "mid": 87000.65,
+     "high": 89857.22,
+     "change_pct": 0.0,
+     "upside_pct": 3.28
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 83954.81,
-     "mid": 87034.36,
-     "high": 90330.29,
-     "change_pct": 0.04,
-     "upside_pct": 3.83
+     "low": 85140.1,
+     "mid": 87000.65,
+     "high": 92147.85,
+     "change_pct": 0.0,
+     "upside_pct": 5.92
     }
    ]
   },
@@ -1752,43 +1752,43 @@
    "category": "construction",
    "unit": "metric ton",
    "last_price": 91250.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 90075.1,
-     "mid": 91250.0,
-     "high": 91559.08,
-     "change_pct": 0.0,
-     "upside_pct": 0.34
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 89255.35,
-     "mid": 91250.0,
-     "high": 91894.29,
-     "change_pct": 0.0,
-     "upside_pct": 0.71
+     "weeks": 1,
+     "low": 89539.72,
+     "mid": 91249.93,
+     "high": 91942.94,
+     "change_pct": -0.0,
+     "upside_pct": 0.76
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 88983.92,
-     "mid": 91250.0,
-     "high": 92287.06,
+     "weeks": 2,
+     "low": 88645.94,
+     "mid": 91250.92,
+     "high": 92558.82,
      "change_pct": 0.0,
-     "upside_pct": 1.14
+     "upside_pct": 1.43
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 88873.78,
-     "mid": 91250.0,
-     "high": 92850.81,
+     "weeks": 3,
+     "low": 88106.3,
+     "mid": 91250.92,
+     "high": 92966.66,
      "change_pct": 0.0,
-     "upside_pct": 1.75
+     "upside_pct": 1.88
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 89518.6,
+     "mid": 91250.92,
+     "high": 95498.17,
+     "change_pct": 0.0,
+     "upside_pct": 4.66
     }
    ]
   },
@@ -1799,43 +1799,43 @@
    "category": "fish_meat",
    "unit": "kg",
    "last_price": 1275.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 1253.59,
-     "mid": 1275.0,
-     "high": 1275.0,
-     "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 1245.12,
+     "weeks": 1,
+     "low": 1261.71,
      "mid": 1275.0,
-     "high": 1285.35,
+     "high": 1305.47,
      "change_pct": 0.0,
-     "upside_pct": 0.81
+     "upside_pct": 2.39
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 1237.84,
+     "weeks": 2,
+     "low": 1250.99,
      "mid": 1275.0,
-     "high": 1300.47,
+     "high": 1317.97,
      "change_pct": 0.0,
-     "upside_pct": 2.0
+     "upside_pct": 3.37
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 1236.97,
+     "weeks": 3,
+     "low": 1246.8,
      "mid": 1275.0,
-     "high": 1304.2,
+     "high": 1323.93,
      "change_pct": 0.0,
-     "upside_pct": 2.29
+     "upside_pct": 3.84
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 1248.63,
+     "mid": 1275.0,
+     "high": 1376.98,
+     "change_pct": 0.0,
+     "upside_pct": 8.0
     }
    ]
   },
@@ -1845,44 +1845,44 @@
    "name_bn": "পিঁয়াজ (দেশী)",
    "category": "spices",
    "unit": "kg",
-   "last_price": 50.0,
-   "last_seen": "2026-11-29",
+   "last_price": 57.5,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 45.43,
-     "mid": 50.11,
-     "high": 59.1,
-     "change_pct": 0.22,
-     "upside_pct": 18.2
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 43.42,
-     "mid": 50.11,
-     "high": 61.78,
-     "change_pct": 0.22,
-     "upside_pct": 23.56
+     "weeks": 1,
+     "low": 47.95,
+     "mid": 57.48,
+     "high": 66.8,
+     "change_pct": -0.03,
+     "upside_pct": 16.17
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 42.41,
-     "mid": 49.98,
-     "high": 63.42,
-     "change_pct": -0.04,
-     "upside_pct": 26.84
+     "weeks": 2,
+     "low": 45.17,
+     "mid": 57.21,
+     "high": 70.12,
+     "change_pct": -0.5,
+     "upside_pct": 21.95
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 43.04,
+     "mid": 57.21,
+     "high": 73.25,
+     "change_pct": -0.5,
+     "upside_pct": 27.39
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 41.24,
-     "mid": 49.98,
-     "high": 61.83,
-     "change_pct": -0.04,
-     "upside_pct": 23.66
+     "low": 37.4,
+     "mid": 57.19,
+     "high": 71.77,
+     "change_pct": -0.54,
+     "upside_pct": 24.82
     }
    ]
   },
@@ -1892,44 +1892,44 @@
    "name_bn": "পাম অয়েল (লুজ)",
    "category": "edible_oil",
    "unit": "litre",
-   "last_price": 171.5,
-   "last_seen": "2026-11-29",
+   "last_price": 170.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 171.5,
-     "mid": 171.5,
-     "high": 173.16,
-     "change_pct": 0.0,
-     "upside_pct": 0.97
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 171.36,
-     "mid": 171.45,
-     "high": 173.73,
-     "change_pct": -0.03,
-     "upside_pct": 1.3
+     "weeks": 1,
+     "low": 168.1,
+     "mid": 170.03,
+     "high": 171.19,
+     "change_pct": 0.02,
+     "upside_pct": 0.7
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 171.27,
-     "mid": 171.45,
-     "high": 174.94,
-     "change_pct": -0.03,
-     "upside_pct": 2.01
+     "weeks": 2,
+     "low": 167.44,
+     "mid": 170.11,
+     "high": 172.25,
+     "change_pct": 0.06,
+     "upside_pct": 1.32
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 167.38,
+     "mid": 170.11,
+     "high": 173.01,
+     "change_pct": 0.06,
+     "upside_pct": 1.77
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 171.14,
-     "mid": 171.45,
-     "high": 175.31,
-     "change_pct": -0.03,
-     "upside_pct": 2.22
+     "low": 166.46,
+     "mid": 170.14,
+     "high": 173.98,
+     "change_pct": 0.08,
+     "upside_pct": 2.34
     }
    ]
   },
@@ -1940,43 +1940,43 @@
    "category": "edible_oil",
    "unit": "litre",
    "last_price": 178.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 177.42,
-     "mid": 178.07,
-     "high": 178.71,
-     "change_pct": 0.04,
-     "upside_pct": 0.4
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 177.35,
-     "mid": 178.05,
-     "high": 179.56,
-     "change_pct": 0.03,
-     "upside_pct": 0.88
+     "weeks": 1,
+     "low": 177.51,
+     "mid": 177.95,
+     "high": 179.03,
+     "change_pct": -0.03,
+     "upside_pct": 0.58
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 177.44,
-     "mid": 178.05,
-     "high": 180.03,
-     "change_pct": 0.03,
-     "upside_pct": 1.14
+     "weeks": 2,
+     "low": 177.29,
+     "mid": 178.11,
+     "high": 179.26,
+     "change_pct": 0.06,
+     "upside_pct": 0.71
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 177.32,
+     "mid": 178.11,
+     "high": 179.94,
+     "change_pct": 0.06,
+     "upside_pct": 1.09
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 177.38,
-     "mid": 178.05,
-     "high": 180.42,
-     "change_pct": 0.03,
-     "upside_pct": 1.36
+     "low": 177.71,
+     "mid": 178.0,
+     "high": 181.57,
+     "change_pct": 0.0,
+     "upside_pct": 2.01
     }
    ]
   },
@@ -1990,40 +1990,40 @@
    "last_seen": "2026-11-29",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 26.38,
-     "mid": 28.09,
-     "high": 31.03,
-     "change_pct": 2.15,
-     "upside_pct": 12.84
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 25.49,
-     "mid": 28.08,
-     "high": 32.22,
-     "change_pct": 2.11,
-     "upside_pct": 17.16
+     "weeks": 1,
+     "low": 25.25,
+     "mid": 27.52,
+     "high": 29.95,
+     "change_pct": 0.07,
+     "upside_pct": 8.91
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 25.04,
-     "mid": 28.23,
-     "high": 32.36,
-     "change_pct": 2.65,
-     "upside_pct": 17.67
+     "weeks": 2,
+     "low": 24.82,
+     "mid": 27.56,
+     "high": 30.83,
+     "change_pct": 0.22,
+     "upside_pct": 12.11
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 24.31,
+     "mid": 27.56,
+     "high": 31.57,
+     "change_pct": 0.22,
+     "upside_pct": 14.8
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 24.61,
-     "mid": 28.2,
-     "high": 32.89,
-     "change_pct": 2.55,
-     "upside_pct": 19.6
+     "low": 21.11,
+     "mid": 27.53,
+     "high": 31.28,
+     "change_pct": 0.11,
+     "upside_pct": 13.75
     }
    ]
   },
@@ -2034,43 +2034,43 @@
    "category": "rice",
    "unit": "kg",
    "last_price": 175.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 175.02,
-     "mid": 175.02,
-     "high": 182.6,
-     "change_pct": 0.01,
-     "upside_pct": 4.34
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 175.54,
-     "mid": 175.73,
-     "high": 182.97,
-     "change_pct": 0.42,
-     "upside_pct": 4.55
+     "weeks": 1,
+     "low": 174.4,
+     "mid": 175.0,
+     "high": 180.0,
+     "change_pct": 0.0,
+     "upside_pct": 2.86
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 175.7,
-     "mid": 175.73,
-     "high": 183.65,
-     "change_pct": 0.42,
-     "upside_pct": 4.94
+     "weeks": 2,
+     "low": 174.37,
+     "mid": 175.12,
+     "high": 180.37,
+     "change_pct": 0.07,
+     "upside_pct": 3.07
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 173.84,
+     "mid": 175.12,
+     "high": 182.08,
+     "change_pct": 0.07,
+     "upside_pct": 4.05
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 175.37,
-     "mid": 175.73,
-     "high": 183.99,
-     "change_pct": 0.42,
-     "upside_pct": 5.14
+     "low": 173.87,
+     "mid": 175.12,
+     "high": 183.48,
+     "change_pct": 0.07,
+     "upside_pct": 4.85
     }
    ]
   },
@@ -2081,43 +2081,43 @@
    "category": "rice",
    "unit": "kg packet",
    "last_price": 215.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 214.15,
-     "mid": 215.12,
-     "high": 215.12,
-     "change_pct": 0.06,
-     "upside_pct": 0.06
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 211.63,
-     "mid": 215.12,
-     "high": 215.12,
-     "change_pct": 0.06,
-     "upside_pct": 0.06
+     "weeks": 1,
+     "low": 215.18,
+     "mid": 215.18,
+     "high": 215.18,
+     "change_pct": 0.08,
+     "upside_pct": 0.08
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 210.29,
-     "mid": 215.66,
-     "high": 215.66,
-     "change_pct": 0.31,
-     "upside_pct": 0.31
+     "weeks": 2,
+     "low": 213.76,
+     "mid": 215.43,
+     "high": 215.43,
+     "change_pct": 0.2,
+     "upside_pct": 0.2
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 213.08,
+     "mid": 215.43,
+     "high": 215.43,
+     "change_pct": 0.2,
+     "upside_pct": 0.2
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 210.11,
-     "mid": 215.66,
-     "high": 215.66,
-     "change_pct": 0.31,
-     "upside_pct": 0.31
+     "low": 212.11,
+     "mid": 215.34,
+     "high": 216.29,
+     "change_pct": 0.16,
+     "upside_pct": 0.6
     }
    ]
   },
@@ -2128,43 +2128,43 @@
    "category": "edible_oil",
    "unit": "5 L bottle",
    "last_price": 1117.5,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 1116.76,
-     "mid": 1117.5,
-     "high": 1120.35,
-     "change_pct": 0.0,
-     "upside_pct": 0.26
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 1117.24,
+     "weeks": 1,
+     "low": 1114.14,
      "mid": 1117.5,
-     "high": 1119.26,
+     "high": 1117.5,
      "change_pct": 0.0,
-     "upside_pct": 0.16
+     "upside_pct": 0.0
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 1116.18,
-     "mid": 1117.5,
-     "high": 1123.68,
-     "change_pct": 0.0,
-     "upside_pct": 0.55
+     "weeks": 2,
+     "low": 1114.26,
+     "mid": 1118.46,
+     "high": 1118.46,
+     "change_pct": 0.09,
+     "upside_pct": 0.09
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 1113.77,
+     "mid": 1118.46,
+     "high": 1118.55,
+     "change_pct": 0.09,
+     "upside_pct": 0.09
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 1115.74,
+     "low": 1110.31,
      "mid": 1117.5,
-     "high": 1127.43,
+     "high": 1122.93,
      "change_pct": 0.0,
-     "upside_pct": 0.89
+     "upside_pct": 0.49
     }
    ]
   },
@@ -2174,44 +2174,44 @@
    "name_bn": "চাল মোটা (স্বর্ণা/চায়না ইরি)",
    "category": "rice",
    "unit": "kg",
-   "last_price": 52.5,
-   "last_seen": "2026-11-29",
+   "last_price": 51.5,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 51.9,
-     "mid": 52.5,
-     "high": 53.06,
-     "change_pct": 0.0,
-     "upside_pct": 1.07
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 51.49,
-     "mid": 52.5,
-     "high": 53.27,
+     "weeks": 1,
+     "low": 50.87,
+     "mid": 51.5,
+     "high": 52.0,
      "change_pct": 0.0,
-     "upside_pct": 1.47
+     "upside_pct": 0.97
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 51.21,
-     "mid": 52.5,
-     "high": 53.69,
+     "weeks": 2,
+     "low": 50.39,
+     "mid": 51.5,
+     "high": 52.5,
      "change_pct": 0.0,
-     "upside_pct": 2.27
+     "upside_pct": 1.94
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 51.13,
-     "mid": 52.5,
-     "high": 53.87,
+     "weeks": 3,
+     "low": 50.03,
+     "mid": 51.5,
+     "high": 52.74,
      "change_pct": 0.0,
-     "upside_pct": 2.61
+     "upside_pct": 2.41
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 49.96,
+     "mid": 51.51,
+     "high": 54.56,
+     "change_pct": 0.02,
+     "upside_pct": 5.94
     }
    ]
   },
@@ -2225,40 +2225,40 @@
    "last_seen": "2026-11-29",
    "forecast": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-13",
      "weeks": 1,
      "low": 79.88,
      "mid": 80.0,
-     "high": 80.47,
+     "high": 80.88,
      "change_pct": 0.0,
-     "upside_pct": 0.59
-    },
-    {
-     "date": "2026-12-13",
-     "weeks": 2,
-     "low": 79.71,
-     "mid": 80.0,
-     "high": 80.8,
-     "change_pct": 0.0,
-     "upside_pct": 1.0
+     "upside_pct": 1.1
     },
     {
      "date": "2026-12-20",
+     "weeks": 2,
+     "low": 79.65,
+     "mid": 80.0,
+     "high": 81.11,
+     "change_pct": 0.0,
+     "upside_pct": 1.39
+    },
+    {
+     "date": "2026-12-27",
      "weeks": 3,
-     "low": 79.63,
+     "low": 79.59,
      "mid": 80.0,
      "high": 81.43,
      "change_pct": 0.0,
      "upside_pct": 1.79
     },
     {
-     "date": "2026-12-27",
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 79.48,
+     "low": 79.7,
      "mid": 80.0,
-     "high": 81.7,
+     "high": 82.83,
      "change_pct": 0.0,
-     "upside_pct": 2.12
+     "upside_pct": 3.54
     }
    ]
   },
@@ -2272,40 +2272,40 @@
    "last_seen": "2026-11-29",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 59.49,
-     "mid": 60.5,
-     "high": 61.27,
-     "change_pct": 0.0,
-     "upside_pct": 1.27
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 59.21,
+     "weeks": 1,
+     "low": 59.46,
      "mid": 60.48,
-     "high": 61.51,
+     "high": 61.09,
      "change_pct": -0.03,
-     "upside_pct": 1.67
+     "upside_pct": 0.98
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 58.98,
-     "mid": 60.48,
-     "high": 61.85,
-     "change_pct": -0.03,
-     "upside_pct": 2.23
+     "weeks": 2,
+     "low": 58.99,
+     "mid": 60.49,
+     "high": 61.33,
+     "change_pct": -0.02,
+     "upside_pct": 1.37
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 58.65,
+     "mid": 60.49,
+     "high": 61.51,
+     "change_pct": -0.02,
+     "upside_pct": 1.67
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 58.9,
-     "mid": 60.48,
-     "high": 62.17,
-     "change_pct": -0.03,
-     "upside_pct": 2.76
+     "low": 59.0,
+     "mid": 60.51,
+     "high": 62.6,
+     "change_pct": 0.02,
+     "upside_pct": 3.47
     }
    ]
   },
@@ -2316,43 +2316,43 @@
    "category": "fish_meat",
    "unit": "kg",
    "last_price": 375.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 372.12,
-     "mid": 375.0,
-     "high": 375.13,
-     "change_pct": 0.0,
-     "upside_pct": 0.03
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 368.81,
+     "weeks": 1,
+     "low": 372.52,
      "mid": 375.0,
-     "high": 375.56,
+     "high": 375.0,
      "change_pct": 0.0,
-     "upside_pct": 0.15
+     "upside_pct": 0.0
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 366.63,
+     "weeks": 2,
+     "low": 369.5,
      "mid": 375.0,
-     "high": 375.91,
+     "high": 375.0,
      "change_pct": 0.0,
-     "upside_pct": 0.24
+     "upside_pct": 0.0
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 366.35,
+     "weeks": 3,
+     "low": 366.74,
      "mid": 375.0,
-     "high": 376.87,
+     "high": 375.0,
      "change_pct": 0.0,
-     "upside_pct": 0.5
+     "upside_pct": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 368.73,
+     "mid": 375.0,
+     "high": 377.38,
+     "change_pct": 0.0,
+     "upside_pct": 0.63
     }
    ]
   },
@@ -2363,30 +2363,21 @@
    "category": "groceries",
    "unit": "kg packet",
    "last_price": 41.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 40.91,
-     "mid": 41.0,
-     "high": 41.0,
-     "change_pct": 0.0,
-     "upside_pct": 0.0
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 40.92,
+     "weeks": 1,
+     "low": 40.88,
      "mid": 41.0,
-     "high": 41.0,
+     "high": 41.01,
      "change_pct": 0.0,
-     "upside_pct": 0.0
+     "upside_pct": 0.02
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 40.96,
+     "weeks": 2,
+     "low": 40.84,
      "mid": 41.0,
      "high": 41.0,
      "change_pct": 0.0,
@@ -2394,12 +2385,21 @@
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 40.94,
+     "weeks": 3,
+     "low": 40.83,
      "mid": 41.0,
      "high": 41.0,
      "change_pct": 0.0,
      "upside_pct": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 40.79,
+     "mid": 41.0,
+     "high": 41.04,
+     "change_pct": 0.0,
+     "upside_pct": 0.1
     }
    ]
   },
@@ -2410,43 +2410,43 @@
    "category": "edible_oil",
    "unit": "1 L bottle",
    "last_price": 204.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 204.07,
-     "mid": 204.61,
-     "high": 207.68,
-     "change_pct": 0.3,
-     "upside_pct": 1.8
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 204.17,
-     "mid": 204.61,
-     "high": 208.48,
-     "change_pct": 0.3,
-     "upside_pct": 2.2
+     "weeks": 1,
+     "low": 204.1,
+     "mid": 204.12,
+     "high": 206.13,
+     "change_pct": 0.06,
+     "upside_pct": 1.04
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 204.28,
-     "mid": 204.61,
-     "high": 208.89,
-     "change_pct": 0.3,
-     "upside_pct": 2.4
+     "weeks": 2,
+     "low": 204.07,
+     "mid": 204.31,
+     "high": 208.14,
+     "change_pct": 0.15,
+     "upside_pct": 2.03
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 204.14,
+     "mid": 204.31,
+     "high": 208.57,
+     "change_pct": 0.15,
+     "upside_pct": 2.24
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 204.37,
-     "mid": 204.61,
-     "high": 209.26,
-     "change_pct": 0.3,
-     "upside_pct": 2.58
+     "low": 204.02,
+     "mid": 204.02,
+     "high": 207.66,
+     "change_pct": 0.01,
+     "upside_pct": 1.79
     }
    ]
   },
@@ -2457,43 +2457,43 @@
    "category": "edible_oil",
    "unit": "2 L bottle",
    "last_price": 410.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 410.1,
-     "mid": 411.08,
-     "high": 415.27,
-     "change_pct": 0.26,
-     "upside_pct": 1.29
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 410.4,
-     "mid": 411.34,
-     "high": 418.51,
-     "change_pct": 0.33,
-     "upside_pct": 2.08
+     "weeks": 1,
+     "low": 410.23,
+     "mid": 410.23,
+     "high": 416.33,
+     "change_pct": 0.06,
+     "upside_pct": 1.54
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 410.84,
-     "mid": 412.47,
-     "high": 418.3,
-     "change_pct": 0.6,
-     "upside_pct": 2.02
+     "weeks": 2,
+     "low": 410.67,
+     "mid": 410.7,
+     "high": 420.6,
+     "change_pct": 0.17,
+     "upside_pct": 2.59
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 410.7,
+     "mid": 410.7,
+     "high": 421.5,
+     "change_pct": 0.17,
+     "upside_pct": 2.8
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 410.9,
-     "mid": 412.47,
-     "high": 418.88,
-     "change_pct": 0.6,
-     "upside_pct": 2.17
+     "low": 410.24,
+     "mid": 410.24,
+     "high": 418.28,
+     "change_pct": 0.06,
+     "upside_pct": 2.02
     }
    ]
   },
@@ -2504,43 +2504,43 @@
    "category": "edible_oil",
    "unit": "5 L bottle",
    "last_price": 1000.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 998.99,
-     "mid": 1004.28,
-     "high": 1020.96,
-     "change_pct": 0.43,
-     "upside_pct": 2.1
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 985.0,
-     "mid": 1004.33,
-     "high": 1028.35,
-     "change_pct": 0.43,
-     "upside_pct": 2.83
+     "weeks": 1,
+     "low": 1000.43,
+     "mid": 1000.57,
+     "high": 1015.38,
+     "change_pct": 0.06,
+     "upside_pct": 1.54
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 985.39,
-     "mid": 1007.08,
-     "high": 1029.94,
-     "change_pct": 0.71,
-     "upside_pct": 2.99
+     "weeks": 2,
+     "low": 1000.39,
+     "mid": 1001.53,
+     "high": 1024.89,
+     "change_pct": 0.15,
+     "upside_pct": 2.49
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 1000.09,
+     "mid": 1001.53,
+     "high": 1027.24,
+     "change_pct": 0.15,
+     "upside_pct": 2.72
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 985.83,
-     "mid": 1007.08,
-     "high": 1032.64,
-     "change_pct": 0.71,
-     "upside_pct": 3.26
+     "low": 1000.09,
+     "mid": 1000.09,
+     "high": 1019.81,
+     "change_pct": 0.01,
+     "upside_pct": 1.98
     }
    ]
   },
@@ -2551,43 +2551,43 @@
    "category": "edible_oil",
    "unit": "litre",
    "last_price": 193.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 192.39,
-     "mid": 193.03,
-     "high": 194.88,
-     "change_pct": 0.02,
-     "upside_pct": 0.97
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 191.84,
-     "mid": 193.11,
-     "high": 195.59,
-     "change_pct": 0.06,
-     "upside_pct": 1.34
+     "weeks": 1,
+     "low": 191.87,
+     "mid": 193.03,
+     "high": 194.54,
+     "change_pct": 0.02,
+     "upside_pct": 0.8
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 191.45,
-     "mid": 193.2,
-     "high": 198.55,
-     "change_pct": 0.1,
-     "upside_pct": 2.88
+     "weeks": 2,
+     "low": 191.15,
+     "mid": 193.26,
+     "high": 197.44,
+     "change_pct": 0.13,
+     "upside_pct": 2.3
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 190.78,
+     "mid": 193.26,
+     "high": 197.93,
+     "change_pct": 0.13,
+     "upside_pct": 2.55
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 191.2,
-     "mid": 193.2,
-     "high": 199.15,
-     "change_pct": 0.1,
-     "upside_pct": 3.19
+     "low": 190.81,
+     "mid": 193.3,
+     "high": 200.11,
+     "change_pct": 0.16,
+     "upside_pct": 3.68
     }
    ]
   },
@@ -2597,44 +2597,44 @@
    "name_bn": "চিনি",
    "category": "groceries",
    "unit": "kg",
-   "last_price": 112.5,
-   "last_seen": "2026-11-29",
+   "last_price": 110.0,
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 110.56,
-     "mid": 112.5,
-     "high": 113.25,
-     "change_pct": 0.0,
-     "upside_pct": 0.67
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 109.31,
-     "mid": 112.5,
-     "high": 113.94,
+     "weeks": 1,
+     "low": 107.63,
+     "mid": 110.0,
+     "high": 111.48,
      "change_pct": 0.0,
-     "upside_pct": 1.28
+     "upside_pct": 1.35
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 108.65,
-     "mid": 112.5,
-     "high": 114.43,
+     "weeks": 2,
+     "low": 106.49,
+     "mid": 110.0,
+     "high": 113.22,
      "change_pct": 0.0,
-     "upside_pct": 1.72
+     "upside_pct": 2.93
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 108.54,
-     "mid": 112.5,
-     "high": 114.24,
+     "weeks": 3,
+     "low": 105.72,
+     "mid": 110.0,
+     "high": 113.8,
      "change_pct": 0.0,
-     "upside_pct": 1.55
+     "upside_pct": 3.45
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 106.41,
+     "mid": 110.0,
+     "high": 114.79,
+     "change_pct": 0.0,
+     "upside_pct": 4.35
     }
    ]
   },
@@ -2645,43 +2645,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 325.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 319.84,
-     "mid": 327.04,
-     "high": 330.22,
-     "change_pct": 0.63,
-     "upside_pct": 1.61
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 318.16,
-     "mid": 327.04,
-     "high": 333.4,
-     "change_pct": 0.63,
-     "upside_pct": 2.58
+     "weeks": 1,
+     "low": 324.07,
+     "mid": 325.13,
+     "high": 330.42,
+     "change_pct": 0.04,
+     "upside_pct": 1.67
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 315.54,
-     "mid": 327.93,
-     "high": 336.25,
-     "change_pct": 0.9,
-     "upside_pct": 3.46
+     "weeks": 2,
+     "low": 321.56,
+     "mid": 325.13,
+     "high": 335.1,
+     "change_pct": 0.04,
+     "upside_pct": 3.11
     },
     {
      "date": "2026-12-27",
+     "weeks": 3,
+     "low": 319.02,
+     "mid": 325.13,
+     "high": 338.11,
+     "change_pct": 0.04,
+     "upside_pct": 4.03
+    },
+    {
+     "date": "2027-01-03",
      "weeks": 4,
-     "low": 314.33,
-     "mid": 327.93,
-     "high": 336.46,
-     "change_pct": 0.9,
-     "upside_pct": 3.53
+     "low": 314.97,
+     "mid": 324.99,
+     "high": 345.74,
+     "change_pct": -0.0,
+     "upside_pct": 6.38
     }
    ]
   },
@@ -2692,43 +2692,43 @@
    "category": "spices",
    "unit": "kg",
    "last_price": 335.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
-     "weeks": 1,
-     "low": 329.74,
-     "mid": 335.0,
-     "high": 337.65,
-     "change_pct": 0.0,
-     "upside_pct": 0.79
-    },
-    {
      "date": "2026-12-13",
-     "weeks": 2,
-     "low": 325.09,
+     "weeks": 1,
+     "low": 322.64,
      "mid": 335.0,
-     "high": 340.1,
+     "high": 336.13,
      "change_pct": 0.0,
-     "upside_pct": 1.52
+     "upside_pct": 0.34
     },
     {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 322.37,
+     "weeks": 2,
+     "low": 318.8,
      "mid": 335.0,
-     "high": 341.8,
+     "high": 337.44,
      "change_pct": 0.0,
-     "upside_pct": 2.03
+     "upside_pct": 0.73
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
-     "low": 317.3,
+     "weeks": 3,
+     "low": 315.42,
      "mid": 335.0,
-     "high": 341.9,
+     "high": 338.84,
      "change_pct": 0.0,
-     "upside_pct": 2.06
+     "upside_pct": 1.15
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 308.61,
+     "mid": 335.0,
+     "high": 340.56,
+     "change_pct": 0.0,
+     "upside_pct": 1.66
     }
    ]
   },
@@ -2739,43 +2739,43 @@
    "category": "stationery",
    "unit": "dista (24 sheets)",
    "last_price": 37.0,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-06",
    "forecast": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-13",
      "weeks": 1,
-     "low": 36.96,
+     "low": 36.99,
      "mid": 37.0,
      "high": 37.02,
      "change_pct": 0.0,
      "upside_pct": 0.05
     },
     {
-     "date": "2026-12-13",
-     "weeks": 2,
-     "low": 36.94,
-     "mid": 37.0,
-     "high": 37.01,
-     "change_pct": 0.0,
-     "upside_pct": 0.03
-    },
-    {
      "date": "2026-12-20",
-     "weeks": 3,
-     "low": 37.0,
+     "weeks": 2,
+     "low": 36.99,
      "mid": 37.0,
-     "high": 37.05,
+     "high": 37.0,
      "change_pct": 0.0,
-     "upside_pct": 0.14
+     "upside_pct": 0.0
     },
     {
      "date": "2026-12-27",
-     "weeks": 4,
+     "weeks": 3,
      "low": 37.0,
      "mid": 37.0,
      "high": 37.04,
      "change_pct": 0.0,
      "upside_pct": 0.11
+    },
+    {
+     "date": "2027-01-03",
+     "weeks": 4,
+     "low": 36.38,
+     "mid": 37.0,
+     "high": 37.12,
+     "change_pct": 0.0,
+     "upside_pct": 0.32
     }
    ]
   }
