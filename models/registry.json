@@ -219,6 +219,12 @@
       "promoted": false,
       "reason": "no new data since last training",
       "at": "2026-12-20T17:34:26+00:00"
+    },
+    {
+      "kind": "weekly",
+      "promoted": false,
+      "reason": "no new data since last training",
+      "at": "2026-12-27T18:19:03+00:00"
     }
   ]
 }
